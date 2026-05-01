@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Milk & Honey Grill — Goshen, CT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Styles pour la nouvelle section Honey */
+    .honey-section {
+      background: linear-gradient(135deg, #fef8e7 0%, #fdf4e0 100%);
+      padding: 6rem 2rem;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .honey-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .honey-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .honey-header .section-label {
+      color: var(--honey);
+    }
+
+    .honey-header h2 {
+      color: var(--bark);
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+    }
+
+    .honey-header p {
+      max-width: 600px;
+      margin: 0 auto;
+      color: var(--bark-mid);
+    }
+
+    .honey-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .honey-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .honey-gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      transition: transform var(--transition), box-shadow var(--transition);
+      cursor: pointer;
+    }
+
+    .honey-gallery img:hover {
+      transform: scale(1.02);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .honey-gallery .featured {
+      grid-column: span 2;
+      height: 320px;
+    }
+
+    .honey-text {
+      padding: 1rem;
+    }
+
+    .honey-text h3 {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      color: var(--honey-dark);
+      margin-bottom: 1rem;
+    }
+
+    .honey-text p {
+      margin-bottom: 1.2rem;
+      line-height: 1.7;
+    }
+
+    .honey-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--honey);
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-top: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .honey-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      .honey-gallery .featured {
+        height: 220px;
+      }
+
+      .honey-gallery img {
+        height: 140px;
+      }
+
+      .honey-section {
+        padding: 4rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+    <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="img/Odd.png" alt="Milk & Honey Grill Logo" class="nav-logo-img">
+        <div class="nav-logo-text">
+          <span class="logo-honey">Milk &amp; Honey</span>
+          <span class="logo-grill">Grill</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="hours.html">Hours &amp; Contact</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero"
+    style="background: linear-gradient(160deg, rgba(61,43,26,.82) 0%, rgba(90,107,78,.7) 100%), url('img/C.png'); background-size: cover; background-position: center;">
+    <div class="hero-texture"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Est. in the heart of Goshen, CT</p>
+      <h1 class="hero-title">Milk &amp; Honey<br /><em>Grill</em></h1>
+      <p class="hero-sub">A mom-and-pop treasure serving honest breakfasts<br />and lunches since the beginning.</p>
+      <div class="hero-cta">
+        <a href="menu.html" class="btn btn-primary">See the Menu</a>
+        <a href="hours.html" class="btn btn-outline">Find Us</a>
+      </div>
+    </div>
+    <div class="hero-badge">
+      <span>Open<br />Tues–Sun</span>
+    </div>
+  </header>
+
+  <!-- INTRO STRIP -->
+  <section class="intro-strip">
+    <div class="strip-item">
+      <span class="strip-icon">&#9749;</span>
+      <span>Fresh-Brewed Coffee</span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item">
+      <span class="strip-icon">&#127858;</span>
+      <span>Hearty Breakfasts</span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item">
+      <span class="strip-icon">&#127807;</span>
+      <span>Local Charm</span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item">
+      <span class="strip-icon">🍯</span>
+      <span>Local Honey</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <div class="about-text">
+      <span class="section-label">Our Story</span>
+      <h2>Small &amp; Mighty,<br />Just the Way We Like It</h2>
+      <p>Tucked along Torrington Road in Goshen, Connecticut, Milk &amp; Honey Grill is the kind of place that regulars
+        don't want to share — but can't help telling everyone about. From generous omelettes to perfectly scrambled eggs
+        and legendary egg sandwiches, every plate is made with care and served with a smile.</p>
+      <p>We keep it simple. Real food. Friendly faces. Fair prices. Come hungry.</p>
+      <a href="hours.html" class="btn btn-primary">Visit Us</a>
+    </div>
+    <div class="about-quote">
+      <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;">
+        <img src="img/A.png" alt="Intérieur Milk & Honey"
+          style="width:100%; height:140px; object-fit:cover; border-radius:8px;">
+        <img src="img/B.png" alt="Ambiance rustique"
+          style="width:100%; height:140px; object-fit:cover; border-radius:8px;">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- NOUVELLE SECTION : OUR GOLDEN HONEY (photos vintage)       -->
+  <!-- ============================================================ -->
+  <section class="honey-section">
+    <div class="honey-container">
+      <div class="honey-header">
+        <span class="section-label">Farm to Table</span>
+        <h2>Our Golden Honey</h2>
+        <p>Locally sourced, naturally crafted — just like grandma used to make.</p>
+      </div>
+      <div class="honey-grid">
+        <div class="honey-gallery">
+          <!-- Photo principale en grand (miel + fleurs + fond bois) -->
+          <img src="img/honey-main.png" alt="Fresh local honey with flowers" class="featured"
+            onerror="this.src='https://placehold.co/800x400/f5efe8/c9873a?text=Our+Honey'">
+          <!-- Photos secondaires vintage -->
+          <img src="img/honey-jar.png" alt="Honey jar rustic"
+            onerror="this.src='https://placehold.co/400x300/f5efe8/c9873a?text=Honey+Jar'">
+          <img src="img/honey-flowers.png" alt="Honey with foods"
+            onerror="this.src='https://placehold.co/400x300/f5efe8/c9873a?text=Flowers+%26+Honey'">
+        </div>
+        <div class="honey-text">
+          <h3>Sweetness from Goshen's own fields 🍯</h3>
+          <p>Our honey is sourced from local beekeepers right here in Litchfield County. The golden, rich flavor comes
+            from wildflowers and clover that bloom across Connecticut's rolling hills — the same landscape that inspired
+            our name.</p>
+          <p>Whether drizzled over warm biscuits, stirred into tea, or simply enjoyed by the spoonful, this is honey the
+            way nature intended. Stop by and take a jar home — when it's gone, it's gone until next season.</p>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="highlights">
+    <span class="section-label center">Why People Love Us</span>
+    <h2 class="center">The Grill Experience</h2>
+    <div class="highlights-grid">
+      <div class="highlight-card">
+        <div class="hc-icon">&#9749;</div>
+        <h3>Great Coffee</h3>
+        <p>Start your morning right. Our coffee is the real stuff — hot, fresh, and worth coming back for.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="hc-icon">&#127860;</div>
+        <h3>Generous Portions</h3>
+        <p>We don't believe in going home hungry. Every plate is loaded with the good stuff.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="hc-icon">&#127968;</div>
+        <h3>Rustic &amp; Cozy</h3>
+        <p>Small, warm, and welcoming. The kind of place that feels like a neighbor's kitchen.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="hc-icon">&#128176;</div>
+        <h3>Fair Prices</h3>
+        <p>A filling, quality breakfast without breaking the bank. That's the Milk &amp; Honey promise.</p>
+      </div>
+    </div>
+  </section>
+  <!--png-->
+
+  <!-- HOURS PREVIEW -->
+  <section class="hours-preview">
+    <div class="hp-content">
+      <span class="section-label">Hours</span>
+      <h2>Come See Us</h2>
+      <table class="hours-table">
+        <tr>
+          <td>Monday
+          <td class="closed">Closed</td>
+        </tr>
+        <tr>
+          <td>Tuesday – Friday</td>
+          <td>6:00 AM – 1:00 PM</td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td>6:00 AM – Noon</td>
+        </tr>
+        <tr>
+          <td>Sunday</td>
+          <td>6:30 AM – Noon</td>
+        </tr>
+      </table>
+      <div class="hp-contact">
+        <a href="tel:8604919001" class="contact-link">📞 (860) 491-9001</a>
+        <a href="https://maps.google.com/?q=59+Torrington+Rd,+Goshen,+CT+06756" target="_blank" class="contact-link">📍
+          59 Torrington Rd, Goshen, CT 06756</a>
+      </div>
+    </div>
+    <div class="hp-map">
+      <iframe title="Milk and Honey Grill Map"
+        src="https://maps.google.com/maps?q=59+Torrington+Rd,+Goshen,+CT+06756&output=embed" width="100%" height="340"
+        style="border:0;border-radius:8px;" allowfullscreen loading="lazy">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- REVIEW TEASER -->
+  <section class="review-teaser">
+    <span class="section-label center">What People Say</span>
+    <h2 class="center">Straight from Our Guests</h2>
+    <div class="rt-cards">
+      <div class="rt-card">
+        <div class="rt-stars">★★★★★</div>
+        <p>"Best breakfast I've ever had. Every item that came out was a solid ten. Amazing staff."</p>
+        <cite>— via Google</cite>
+      </div>
+      <div class="rt-card">
+        <div class="rt-stars">★★★★★</div>
+        <p>"Small and mighty. Bring cash. Guaranteed you will leave happy and full."</p>
+        <cite>— via Yelp</cite>
+      </div>
+      <div class="rt-card">
+        <div class="rt-stars">★★★★★</div>
+        <p>"Egg sandwiches best around. Omelettes large and packed. Always worth the drive."</p>
+        <cite>— via Yelp</cite>
+      </div>
+    </div>
+    <div class="center" style="margin-top:2.5rem">
+      <a href="reviews.html" class="btn btn-primary">Read All Reviews &amp; Leave Yours</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">Milk &amp; Honey Grill</p>
+        <p>59 Torrington Rd, Goshen, CT 06756<br />(860) 491-9001</p>
+      </div>
+      <div class="footer-links">
+        <p class="footer-heading">Navigate</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="hours.html">Hours &amp; Contact</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <p class="footer-heading">Find Us Online</p>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/p/The-Milk-and-Honey-Grill-100076213358050/" target="_blank"
+            class="social-btn fb">Facebook</a>
+          <a href="https://www.yelp.com/biz/the-milk-and-honey-grill-goshen" target="_blank"
+            class="social-btn yelp">Yelp</a>
+          <a href="https://www.google.com/maps/place/The+Milk+and+Honey+Grill" target="_blank"
+            class="social-btn google">Google</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Milk &amp; Honey Grill — Goshen, Connecticut</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

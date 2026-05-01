@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hours &amp; Contact — Milk &amp; Honey Grill</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="img/Odd.png" alt="Milk & Honey Grill Logo" class="nav-logo-img">
+        <div class="nav-logo-text">
+          <span class="logo-honey">Milk &amp; Honey</span>
+          <span class="logo-grill">Grill</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="hours.html" class="active">Hours &amp; Contact</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <span class="section-label center" style="color:var(--honey-light)">Come See Us</span>
+    <h1>Hours &amp; Contact</h1>
+    <p>We'd love to see you. Find us in the heart of Goshen, CT.</p>
+  </div>
+
+  <div class="hours-contact-page">
+
+    <!-- Hours -->
+    <div class="hcp-box">
+      <h2>&#128337; Opening Hours</h2>
+      <table class="hours-table" style="width:100%">
+        <tr><td>Monday</td><td class="closed">Closed</td></tr>
+        <tr><td>Tuesday</td><td>6:00 AM – 1:00 PM</td></tr>
+        <tr><td>Wednesday</td><td>6:00 AM – 1:00 PM</td></tr>
+        <tr><td>Thursday</td><td>6:00 AM – 1:00 PM</td></tr>
+        <tr><td>Friday</td><td>6:00 AM – 1:00 PM</td></tr>
+        <tr><td>Saturday</td><td>6:00 AM – 12:00 PM (Noon)</td></tr>
+        <tr><td>Sunday</td><td>6:30 AM – 12:00 PM (Noon)</td></tr>
+      </table>
+      <p style="margin-top:1.2rem;font-size:.85rem;color:var(--muted)">Hours may vary on holidays. Call ahead to confirm.</p>
+    </div>
+
+    <!-- Contact -->
+    <div class="hcp-box">
+      <h2>&#128222; Get in Touch</h2>
+      <div style="display:flex;flex-direction:column;gap:1.4rem;margin-top:.5rem">
+
+        <div>
+          <p style="font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:var(--honey);margin-bottom:.3rem">Phone</p>
+          <a href="tel:8604919001" style="font-family:var(--font-display);font-size:1.5rem;color:var(--bark);font-weight:700;text-decoration:none">(860) 491-9001</a>
+        </div>
+
+        <div>
+          <p style="font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:var(--honey);margin-bottom:.3rem">Address</p>
+          <p style="color:var(--bark);font-weight:600;margin:0">59 Torrington Road<br />Goshen, CT 06756</p>
+        </div>
+
+        <div>
+          <p style="font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:var(--honey);margin-bottom:.8rem">Find Us Online</p>
+          <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+            <a href="https://www.facebook.com/p/The-Milk-and-Honey-Grill-100076213358050/" target="_blank" class="btn btn-primary" style="padding:.6rem 1.2rem;font-size:.78rem">Facebook</a>
+            <a href="https://www.yelp.com/biz/the-milk-and-honey-grill-goshen" target="_blank" class="btn btn-primary" style="padding:.6rem 1.2rem;font-size:.78rem;background:#d32323;border-color:#d32323">Yelp</a>
+            <a href="https://www.google.com/maps/place/The+Milk+and+Honey+Grill/@41.8368,-73.2288,17z" target="_blank" class="btn btn-primary" style="padding:.6rem 1.2rem;font-size:.78rem;background:#4285f4;border-color:#4285f4">Google</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div class="hcp-map">
+      <h2 style="color:var(--bark);margin-bottom:1.2rem">&#128205; Find Us</h2>
+      <iframe
+        title="Milk and Honey Grill Location"
+        src="https://maps.google.com/maps?q=59+Torrington+Rd,+Goshen,+CT+06756&output=embed"
+        width="100%" height="400"
+        style="border:0;border-radius:10px;box-shadow:0 4px 24px rgba(61,43,26,.12)"
+        allowfullscreen loading="lazy">
+      </iframe>
+      <p style="margin-top:1rem;font-size:.85rem;color:var(--muted)">
+        <a href="https://maps.google.com/?q=59+Torrington+Rd,+Goshen,+CT+06756" target="_blank" style="color:var(--honey-dark);font-weight:700">Open in Google Maps &#8599;</a>
+      </p>
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">Milk &amp; Honey Grill</p>
+        <p>59 Torrington Rd, Goshen, CT 06756<br />(860) 491-9001</p>
+      </div>
+      <div class="footer-links">
+        <p class="footer-heading">Navigate</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="hours.html">Hours &amp; Contact</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <p class="footer-heading">Find Us Online</p>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/p/The-Milk-and-Honey-Grill-100076213358050/" target="_blank" class="social-btn fb">Facebook</a>
+          <a href="https://www.yelp.com/biz/the-milk-and-honey-grill-goshen" target="_blank" class="social-btn yelp">Yelp</a>
+          <a href="https://www.google.com/maps/place/The+Milk+and+Honey+Grill" target="_blank" class="social-btn google">Google</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Milk &amp; Honey Grill — Goshen, Connecticut</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

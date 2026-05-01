@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Milk &amp; Honey Grill</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .menu-card-section {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+    }
+
+    .menu-card-item {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+      margin-bottom: 5rem;
+      background: var(--warm-white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .menu-card-item:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .menu-card-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      min-height: 380px;
+      background: var(--cream);
+    }
+
+    .menu-card-content {
+      padding: 2.5rem;
+    }
+
+    .menu-card-content h2 {
+      color: var(--bark);
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      border-left: 4px solid var(--honey);
+      padding-left: 1rem;
+    }
+
+    .menu-card-content p {
+      color: var(--bark-mid);
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+    }
+
+    .menu-card-price {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--honey);
+      font-weight: 700;
+      margin-top: 1rem;
+    }
+
+    .menu-note {
+      background: var(--cream);
+      border-left: 4px solid var(--honey);
+      border-radius: var(--radius);
+      padding: 1.5rem 2rem;
+      margin: 2rem auto;
+      max-width: 900px;
+      text-align: center;
+    }
+
+    .menu-card-item.reverse {
+      direction: rtl;
+    }
+
+    .menu-card-item.reverse .menu-card-content {
+      direction: ltr;
+    }
+
+    /* ===== HEADER AVEC CARROUSEL D'IMAGES ===== */
+        /* ===== HEADER AVEC CARROUSEL D'IMAGES - CORRIGÉ ===== */
+    .page-header {
+      position: relative;
+      padding: 8rem 2rem 4rem;
+      text-align: center;
+      overflow: hidden;
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Conteneur du texte pour un centrage parfait */
+    .page-header-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .page-header-content .section-label {
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    .page-header-content h1 {
+      color: #fff;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      margin-bottom: 0.5rem;
+    }
+
+    .page-header-content p {
+      color: rgba(255,255,255,0.85);
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    /* Carrousel d'images de fond */
+    .hero-carousel {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+    }
+
+    .hero-carousel .slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity 1.5s ease-in-out;
+    }
+
+    .hero-carousel .slide.active {
+      opacity: 1;
+    }
+
+    /* Overlay sombre pour que le texte reste lisible */
+    .page-header::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(61,43,26,0.75) 0%, rgba(90,107,78,0.7) 100%);
+      z-index: 1;
+    }
+
+    .page-header h1,
+    .page-header p,
+    .page-header .section-label {
+      position: relative;
+      z-index: 2;
+    }
+
+    .page-header h1 {
+      color: #fff;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      margin-bottom: 0.5rem;
+    }
+
+    .page-header p {
+      color: rgba(255,255,255,0.85);
+      max-width: 520px;
+      margin: auto;
+    }
+
+    @media (max-width: 768px) {
+      .menu-card-item {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .menu-card-item.reverse {
+        direction: ltr;
+      }
+
+      .menu-card-image {
+        min-height: 250px;
+      }
+
+      .menu-card-content {
+        padding: 1.8rem;
+      }
+
+      .menu-card-content h2 {
+        font-size: 1.5rem;
+      }
+
+      .page-header {
+        min-height: 50vh;
+        padding: 6rem 1.5rem 3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="img/Odd.png" alt="Milk & Honey Grill Logo" class="nav-logo-img">
+        <div class="nav-logo-text">
+          <span class="logo-honey">Milk &amp; Honey</span>
+          <span class="logo-grill">Grill</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="hours.html">Hours &amp; Contact</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+      </ul>
+    </div>
+  </nav>
+
+    <!-- HEADER AVEC CARROUsel D'IMAGES (version corrigée) -->
+  <div class="page-header">
+    <div class="hero-carousel" id="heroCarousel">
+      <div class="slide active" style="background-image: url('img/honey-flowers.png');"></div>
+      <div class="slide" style="background-image: url('img/food-bg2.png');"></div>
+      <div class="slide" style="background-image: url('img/food-bg3.png');"></div>
+    </div>
+    <div class="page-header-content">
+      <span class="section-label center" style="color:var(--honey-light);">What We Serve</span>
+      <h1>Our Menu</h1>
+      <p>Breakfast &amp; lunch classics made with care — every single morning.</p>
+    </div>
+  </div>
+
+  <div class="menu-card-section">
+
+    <!-- SECTION 1: BREAKFAST -->
+    <div class="menu-card-item">
+      <div class="menu-card-image">
+        <img src="img/image000000.JPG" alt="Menu" style="width:100%; height:100%; object-fit:cover;" onerror="this.src='https://placehold.co/600x500/f5efe8/5a6b4e?text=Breakfast+Menu'">
+      </div>
+      <div class="menu-card-content">
+        <h2>🍳 Breakfast Menu</h2>
+        <p>Start your day right with our hearty breakfast classics. From fluffy pancakes and golden French toast to loaded omelettes and our famous egg sandwiches — every plate is made fresh to order.</p>
+        <p><strong>Signature items:</strong> The Hungry Man, Omelettes (build your own), Egg Sandwich, Pancakes, French Toast.</p>
+        <div class="menu-card-price">Served until 1pm</div>
+      </div>
+    </div>
+
+    <!-- SECTION 2: LUNCH -->
+    <div class="menu-card-item reverse">
+      <div class="menu-card-image">
+        <img src="img/image000001.JPG" alt="Lunch Menu" style="width:100%; height:100%; object-fit:cover;" onerror="this.src='https://placehold.co/600x500/f5efe8/5a6b4e?text=Lunch+Menu'">
+      </div>
+      <div class="menu-card-content">
+        <h2>🥪 Lunch Menu</h2>
+        <p>Hearty sandwiches, fresh salads, and daily specials that keep locals coming back. Our Turkey BLT is a guest favorite, and our grilled sandwiches are made to order.</p>
+        <p><strong>Signature items:</strong> Turkey BLT, Grilled Sandwiches, Seasonal Soups (chowders a specialty in winter).</p>
+        <div class="menu-card-price">Served from 11am</div>
+      </div>
+    </div>
+
+    <!-- SECTION 3: SPECIAL SANDWICH -->
+    <div class="menu-card-item">
+      <div class="menu-card-image">
+        <img src="img/image000002.JPG" alt="Special Sandwich Menu" style="width:100%; height:100%; object-fit:cover;" onerror="this.src='https://placehold.co/600x500/f5efe8/5a6b4e?text=Special+Sandwich'">
+      </div>
+      <div class="menu-card-content">
+        <h2>🥙 Special Sandwiches</h2>
+        <p>Our chef's rotating selection of unique sandwiches made with fresh, local ingredients. Ask your server about today's special — it might just become your new favorite.</p>
+        <p><strong>Ask about:</strong> Daily specials, Seasonal creations, Guest favorites.</p>
+        <div class="menu-card-price">Limited availability — call ahead!</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="menu-note">
+    <strong>📞 Please note:</strong> Menu items and availability may vary. Call us at <a href="tel:8604919001" style="color:var(--honey-dark);font-weight:700">(860) 491-9001</a> for today's specials and seasonal items. <strong>Cash preferred.</strong>
+    <br /><br />
+    Follow us on <a href="https://www.facebook.com/p/The-Milk-and-Honey-Grill-100076213358050/" target="_blank" style="color:var(--honey-dark);font-weight:700">Facebook</a> for the latest specials.
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">Milk &amp; Honey Grill</p>
+        <p>59 Torrington Rd, Goshen, CT 06756<br />(860) 491-9001</p>
+      </div>
+      <div class="footer-links">
+        <p class="footer-heading">Navigate</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="hours.html">Hours &amp; Contact</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <p class="footer-heading">Find Us Online</p>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/p/The-Milk-and-Honey-Grill-100076213358050/" target="_blank" class="social-btn fb">📘 Facebook</a>
+          <a href="https://www.yelp.com/biz/the-milk-and-honey-grill-goshen" target="_blank" class="social-btn yelp">⭐ Yelp</a>
+          <a href="https://www.google.com/maps/place/The+Milk+and+Honey+Grill" target="_blank" class="social-btn google">🗺️ Google</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Milk &amp; Honey Grill — Goshen, Connecticut</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+
+  <!-- Script pour le carrousel d'images -->
+  <script>
+    (function() {
+      const slides = document.querySelectorAll('#heroCarousel .slide');
+      if (slides.length <= 1) return;
+      
+      let current = 0;
+      
+      function nextSlide() {
+        slides[current].classList.remove('active');
+        current = (current + 1) % slides.length;
+        slides[current].classList.add('active');
+      }
+      
+      // Change toutes les 9 secondes
+      setInterval(nextSlide, 9000);
+    })();
+  </script>
+</body>
+</html>
